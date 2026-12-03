@@ -4,6 +4,7 @@
   font-family:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
 }
 *{box-sizing:border-box}
+h1,h2,h3{font-variation-settings:"opsz" 40}
 body{margin:0;background:var(--bg);color:var(--ink);font-size:17px;line-height:1.5}
 a{color:inherit}
 img{max-width:100%;display:block}
