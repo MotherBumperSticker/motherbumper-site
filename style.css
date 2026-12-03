@@ -1,5 +1,5 @@
 :root{
-  --y:#FFD21F; --y-soft:#FFF3C4; --ink:#111; --muted:#55544e; --line:#e2dfd3; --bg:#fffdf6; --card:#fff;
+  --y:#FFD21F; --y-soft:#FFF3C4; --ink:#111; --muted:#55544e; --line:#e2dfd3; --bg:#FFF0DD; --card:#fff;
   --good:#1f7a45; --warn:#b4231a;
   font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;
 }
