@@ -1,2 +1,4 @@
-/how-texts-work/*  /sms-opt-in/  301
-/how-texts-work   /sms-opt-in/  301
+/how-texts-work/*  /activate/  301
+/how-texts-work   /activate/  301
+/sms-opt-in/*  /activate/  301
+/sms-opt-in    /activate/  301
